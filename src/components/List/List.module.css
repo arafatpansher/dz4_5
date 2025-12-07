@@ -1,0 +1,18 @@
+.list {
+  color: black;
+  width: 260px;
+  margin: 20px auto;
+  padding: 15px;
+  border-radius: 10px;
+  background: #fafafa;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+}
+
+.list ul {
+  padding-left: 20px;
+}
+
+.list li {
+  margin-bottom: 6px;
+  font-size: 16px;
+}
